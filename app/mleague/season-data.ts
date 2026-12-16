@@ -71,7 +71,7 @@ export const REGULAR_2026_27 = {
   gamesPlayed: 208,
   totalGames: 300,
   summary:
-    "大和証券Mリーグ2026-27は12月15日終了時点で208試合を消化。鈴木大介、勝又健志、萩原聖人、尻無濱航が同日のトップを獲得し、赤坂ドリブンズが500.8ptで暫定首位に立った。",
+    "大和証券Mリーグ2026-27は12月15日終了時点で208試合を消化。鈴木大介、勝又健志、萩原聖人、尻無濱航が同日のトップを獲得し、赤坂ドリブンズが514.0ptで暫定首位に立った。",
   standings: [
     { rank: 1, teamSlug: "drivens", points: 514.0, gamesPlayed: 84, gamesTotal: 120, firsts: 29, bestScore: 84800 },
     { rank: 2, teamSlug: "sakura-knights", points: 397.6, gamesPlayed: 84, gamesTotal: 120, firsts: 30, bestScore: 72100 },
